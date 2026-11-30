@@ -1,6 +1,6 @@
 # Research evidence
 
-Upstream PR status checked November 1, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science, and looking to join a startup team full-time from January 2027 in San Francisco or New York.
+Upstream PR status checked November 30, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am looking to join a startup full-time from January 2027 in the Bay Area or New York (relocating from Toronto).
 
 [Resume (PDF)](resume/Yusef_Syed_Resume.pdf) · [Email](mailto:yusefmsyed@gmail.com)
 
@@ -21,7 +21,7 @@ The [open edition](https://github.com/YusefSyed/scopehaven-oss) is public under 
 
 The deterministic engine evaluates 13 synthetic scenarios under four evidence conditions with two scorers: 104 scorer configurations. It separates proposed actions, executed effects and unknown outcomes. Independent state checks cover state changes before an error and publication followed by revocation.
 
-A separate constrained integration contains 24 local-Qwen tool-use samples, not a general safety-rate estimate. A frozen 624-trial two-model study used a pre-specified, version-controlled protocol. Invalid-output rates differed between prompting conditions, so claims of improvement were withheld; descriptive results and missing-output sensitivity were retained. This was a protocol in the public Git history, not an external registration service. See the [results](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/artifacts/engine/latest/results.jsonl), [local-model report](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/artifacts/inspect-tool-execution/local-v1/REPORT.md), and [benchmark scope](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/BENCHMARK_CARD.md).
+A separate constrained integration contains 24 local-Qwen tool-use samples, not a general safety-rate estimate. A frozen 624-trial two-model study used a pre-specified, version-controlled protocol. The intervention failed five of six preregistered promotion gates and invalid-output rates differed between prompting conditions, so claims of improvement were withheld; descriptive results and missing-output sensitivity were retained. This was a protocol in the public Git history, not an external registration service. See the [results](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/artifacts/engine/latest/results.jsonl), [local-model report](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/artifacts/inspect-tool-execution/local-v1/REPORT.md), and [benchmark scope](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/BENCHMARK_CARD.md).
 
 The pinned tree preserves the experiment inputs, reports, and reproducibility records. The repository README describes the current implementation.
 
@@ -37,16 +37,34 @@ Three seeded set encoders trained on 27,683 Fashionpedia annotation groups achie
 
 A local scheduling prototype separates model suggestions from an independent constraint verifier and coordinator-only apply, approve and export operations. Its recorded workflow uses synthetic data; four inspected model requests excluded raw names, titles and instruction-like notes. The contest entry was submitted; no prize or selection is claimed.
 
-## External open source
+## Merged upstream
 
-Fourteen PRs were verified merged across six external upstream repositories, last checked November 1, 2026. Personal repositories and hackathon team work are excluded:
+29 merged PRs in 14 external repositories, checked November 30, 2026: the 28 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
 
-- W&B RAI Toolkit: [30](https://github.com/wandb/rai-toolkit/pull/30), [31](https://github.com/wandb/rai-toolkit/pull/31), [51](https://github.com/wandb/rai-toolkit/pull/51), [52](https://github.com/wandb/rai-toolkit/pull/52), [106](https://github.com/wandb/rai-toolkit/pull/106).
+- Google ADK: [8074](https://github.com/google/adk-python/pull/8074) (an eval marked a correct no-argument tool call as a miss).
+- NVIDIA NeMo Agent Toolkit: [2630](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2630), [2641](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) (unparseable RAG-judge replies now reported as errors).
+- NVIDIA SkillSpector: [1163](https://github.com/NVIDIA/SkillSpector/pull/1163).
+- W&B RAI Toolkit: [30](https://github.com/wandb/rai-toolkit/pull/30), [31](https://github.com/wandb/rai-toolkit/pull/31), [51](https://github.com/wandb/rai-toolkit/pull/51), [52](https://github.com/wandb/rai-toolkit/pull/52), [106](https://github.com/wandb/rai-toolkit/pull/106) (a failed prediction's error text no longer scores as a pass), [134](https://github.com/wandb/rai-toolkit/pull/134).
+- Meridian Labs Inspect Scout: [586](https://github.com/meridianlabs-ai/inspect_scout/pull/586), [617](https://github.com/meridianlabs-ai/inspect_scout/pull/617), [681](https://github.com/meridianlabs-ai/inspect_scout/pull/681), [819](https://github.com/meridianlabs-ai/inspect_scout/pull/819).
 - Microsoft Agent Lightning: [580](https://github.com/microsoft/agent-lightning/pull/580), [582](https://github.com/microsoft/agent-lightning/pull/582), [584](https://github.com/microsoft/agent-lightning/pull/584), [585](https://github.com/microsoft/agent-lightning/pull/585).
 - Microsoft PyRIT: [2537](https://github.com/microsoft/PyRIT/pull/2537).
-- Meridian Labs Inspect Scout: [586](https://github.com/meridianlabs-ai/inspect_scout/pull/586), [617](https://github.com/meridianlabs-ai/inspect_scout/pull/617).
-- Kornia: [4185](https://github.com/kornia/kornia/pull/4185).
+- Hugging Face Transformers: [50606](https://github.com/huggingface/transformers/pull/50606).
 - Apache Arrow: [51160](https://github.com/apache/arrow/pull/51160).
+- A2A Python SDK: [1442](https://github.com/a2aproject/a2a-python/pull/1442).
+- Reflex: [7829](https://github.com/reflex-dev/reflex/pull/7829).
+- Roboflow trackers: [675](https://github.com/roboflow/trackers/pull/675).
+- Kornia: [4185](https://github.com/kornia/kornia/pull/4185), [6844](https://github.com/kornia/kornia/pull/6844).
+- Sentience Governor: [23](https://github.com/crescerelabs/sentience-governor/pull/23), [25](https://github.com/crescerelabs/sentience-governor/pull/25), [28](https://github.com/crescerelabs/sentience-governor/pull/28).
 
-Each link above leads to the merged upstream change and its review history.
+Each link leads to the merged change and its review history. Built with AI coding agents that I direct and review.
 
+## Security research
+
+Filed 24 GitHub security advisories and 3 HackerOne reports (authorization, code-execution, credential and data-exposure flaws) with 19 open-source projects, each reproduced 3 of 3 by an automated harness; five triaged so far, as of November 30, 2026.
+
+Published: [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; I am a credited reporter) in the official MCP git server, where a repository's submodule configuration could run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
+
+## Paper findings
+
+- ToolEffectBench: on one synthetic task, agents' own final reports denied at least 13 forbidden publications that the sandbox showed had happened, and an end-state-only check missed 10 that were later revoked.
+- Checks for Checkers: a sealed, blind comparison of my Scopehaven checker and an open-source eval framework on 96 planted-defect and 96 clean cases: 83 vs 88 caught, no significant gap (p = 0.30), published as a null result.
