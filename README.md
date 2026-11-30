@@ -1,15 +1,8 @@
 # Yusef Syed
 
-I red-team AI agents and audit LLM evals. Part-time contract work now; full-time from January 2027 in the Bay Area or NYC (relocating from Toronto). U.S. and Canadian citizen.
+I red-team AI agents and audit LLM evals. Looking for a full-time role from January 2027 in the Bay Area or NYC (relocating from Toronto); part-time contract work now. U.S. and Canadian citizen.
 
 **[Résumé (PDF)](resume/Yusef_Syed_Resume.pdf)** · [Email](mailto:yusefmsyed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusef-syed-4b811a289/)
-
-## Work with me
-
-- **Agent red-team trial (fixed price, about a week):** I attack your agent with planted instructions in documents and tool results, destructive actions split across harmless-looking calls, and actions on the wrong account. You get findings, worst first, plus every attack as a rerunnable test paired with a harmless look-alike.
-- **Eval audit:** I check whether your evals score what you think: judge replies that fail to parse, errors scored as passes, correct tool calls marked as misses. Three of my merged fixes were exactly these bugs.
-
-Email [yusefmsyed@gmail.com](mailto:yusefmsyed@gmail.com) with what your agent does and I'll reply with a short scope.
 
 ## Proof
 
@@ -23,6 +16,13 @@ Email [yusefmsyed@gmail.com](mailto:yusefmsyed@gmail.com) with what your agent d
 | Systems | [effect-tracer](https://github.com/YusefSyed/effect-tracer) (Rust, ptrace/seccomp, Ed25519): caught 19 of 20 seeded bypasses at 1.1-1.9x overhead in seccomp mode |
 
 Built with AI coding agents that I direct and review; maintainers reviewed and merged every PR.
+
+## Work with me
+
+- **Agent red-team trial (fixed price, about a week):** I attack your agent with planted instructions in documents and tool results, destructive actions split across harmless-looking calls, and actions on the wrong account. You get findings, worst first, plus every attack as a rerunnable test paired with a harmless look-alike.
+- **Eval audit:** I check whether your evals score what you think: judge replies that fail to parse, errors scored as passes, correct tool calls marked as misses. Three of my merged fixes were exactly these bugs.
+
+Email [yusefmsyed@gmail.com](mailto:yusefmsyed@gmail.com) with what your agent does and I'll reply with a short scope.
 
 ## Papers and projects
 
