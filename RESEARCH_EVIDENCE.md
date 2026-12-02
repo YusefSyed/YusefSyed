@@ -39,7 +39,7 @@ A local scheduling prototype separates model suggestions from an independent con
 
 ## Merged upstream
 
-29 merged PRs in 14 external repositories, checked November 30, 2026: the 28 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
+30 merged PRs in 14 external repositories, checked December 2, 2026: the 29 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
 
 - Google ADK: [8074](https://github.com/google/adk-python/pull/8074) (an eval marked a correct no-argument tool call as a miss).
 - NVIDIA NeMo Agent Toolkit: [2630](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2630), [2641](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) (unparseable RAG-judge replies now reported as errors).
@@ -47,7 +47,7 @@ A local scheduling prototype separates model suggestions from an independent con
 - W&B RAI Toolkit: [30](https://github.com/wandb/rai-toolkit/pull/30), [31](https://github.com/wandb/rai-toolkit/pull/31), [51](https://github.com/wandb/rai-toolkit/pull/51), [52](https://github.com/wandb/rai-toolkit/pull/52), [106](https://github.com/wandb/rai-toolkit/pull/106) (a failed prediction's error text no longer scores as a pass), [134](https://github.com/wandb/rai-toolkit/pull/134).
 - Meridian Labs Inspect Scout: [586](https://github.com/meridianlabs-ai/inspect_scout/pull/586), [617](https://github.com/meridianlabs-ai/inspect_scout/pull/617), [681](https://github.com/meridianlabs-ai/inspect_scout/pull/681), [819](https://github.com/meridianlabs-ai/inspect_scout/pull/819).
 - Microsoft Agent Lightning: [580](https://github.com/microsoft/agent-lightning/pull/580), [582](https://github.com/microsoft/agent-lightning/pull/582), [584](https://github.com/microsoft/agent-lightning/pull/584), [585](https://github.com/microsoft/agent-lightning/pull/585).
-- Microsoft PyRIT: [2537](https://github.com/microsoft/PyRIT/pull/2537).
+- Microsoft PyRIT: [2537](https://github.com/microsoft/PyRIT/pull/2537), [4326](https://github.com/microsoft/PyRIT/pull/4326).
 - Hugging Face Transformers: [50606](https://github.com/huggingface/transformers/pull/50606).
 - Apache Arrow: [51160](https://github.com/apache/arrow/pull/51160).
 - A2A Python SDK: [1442](https://github.com/a2aproject/a2a-python/pull/1442).
