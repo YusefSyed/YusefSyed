@@ -1,6 +1,6 @@
 # Yusef Syed
 
-I red-team AI agents and audit LLM evals. Looking for a full-time role from January 2027 in the Bay Area or NYC (relocating from Toronto); part-time contract work now. U.S. and Canadian citizen.
+I red-team AI agents and audit LLM evals. Looking for a full-time role from January 2027, open to any US city (based in Toronto); part-time contract work now. U.S. and Canadian citizen.
 
 **[Résumé (PDF)](resume/Yusef_Syed_Resume.pdf)** · [Email](mailto:yusefmsyed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusef-syed-4b811a289/)
 
@@ -8,7 +8,7 @@ I red-team AI agents and audit LLM evals. Looking for a full-time role from Janu
 
 | | |
 |---|---|
-| Agent red teaming | Part-time contract red-teaming a YC-backed AI startup's multi-tool LangGraph agent with Inspect AI (client confidential) |
+| Agent red teaming | Part-time contract red-teaming multi-tool LangGraph agents with Inspect AI for a YC-backed AI startup (client confidential) |
 | Security | Credited reporter on a high-severity advisory in the official MCP git server: [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (CVSS 7.8) |
 | Evals that score correctly | Merged fixes in [Google ADK](https://github.com/google/adk-python/pull/8074), [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) and [W&B RAI Toolkit](https://github.com/wandb/rai-toolkit/pull/106) |
 | Open source | **29 merged PRs in 14 repos**, including Google ADK, NVIDIA, Microsoft PyRIT, Hugging Face Transformers and Apache Arrow ([full list](RESEARCH_EVIDENCE.md#merged-upstream)) |

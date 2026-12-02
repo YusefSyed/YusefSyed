@@ -1,6 +1,6 @@
 # Research evidence
 
-Upstream PR status checked November 30, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am looking to join a startup full-time from January 2027 in the Bay Area or New York (relocating from Toronto).
+Upstream PR status checked November 30, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am looking to join a startup full-time from January 2027, open to any US city (based in Toronto).
 
 [Resume (PDF)](resume/Yusef_Syed_Resume.pdf) · [Email](mailto:yusefmsyed@gmail.com)
 
