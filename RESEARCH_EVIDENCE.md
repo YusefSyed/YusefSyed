@@ -1,6 +1,6 @@
 # Research evidence
 
-Upstream PR status checked November 30, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am looking to join a startup full-time from January 2027, open to any US city (based in Toronto).
+Upstream PR status checked December 2, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am looking to join a startup full-time from January 2027, open to any US city (based in Toronto).
 
 [Resume (PDF)](resume/Yusef_Syed_Resume.pdf) · [Email](mailto:yusefmsyed@gmail.com)
 
@@ -60,7 +60,7 @@ Each link leads to the merged change and its review history. Built with AI codin
 
 ## Security research
 
-Filed 24 GitHub security advisories and 3 HackerOne reports (authorization, code-execution, credential and data-exposure flaws) with 19 open-source projects, each reproduced 3 of 3 by an automated harness; five triaged so far, as of November 30, 2026.
+Filed 27 private vulnerability reports (24 via GitHub, 3 via HackerOne) covering authorization, code-execution, credential and data-exposure flaws, with 19 open-source projects; maintainers have accepted 5 so far, one published, as of December 2, 2026.
 
 Published: [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; I am a credited reporter) in the official MCP git server, where a repository's submodule configuration could run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
 
