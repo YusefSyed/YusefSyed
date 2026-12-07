@@ -39,7 +39,7 @@ A local scheduling prototype separates model suggestions from an independent con
 
 ## Merged upstream
 
-30 merged PRs in 14 external repositories, checked December 2, 2026: the 29 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
+31 merged PRs in 15 external repositories, checked December 7, 2026: the 30 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
 
 - Google ADK: [8074](https://github.com/google/adk-python/pull/8074) (an eval marked a correct no-argument tool call as a miss).
 - NVIDIA NeMo Agent Toolkit: [2630](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2630), [2641](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) (unparseable RAG-judge replies now reported as errors).
@@ -50,6 +50,7 @@ A local scheduling prototype separates model suggestions from an independent con
 - Microsoft PyRIT: [2537](https://github.com/microsoft/PyRIT/pull/2537), [4326](https://github.com/microsoft/PyRIT/pull/4326).
 - Hugging Face Transformers: [50606](https://github.com/huggingface/transformers/pull/50606).
 - Apache Arrow: [51160](https://github.com/apache/arrow/pull/51160).
+- Sentry Python SDK: [7397](https://github.com/getsentry/sentry-python/pull/7397) (the SDK now matches its own endpoint by parsed hostname, so look-alike URLs no longer pass).
 - A2A Python SDK: [1442](https://github.com/a2aproject/a2a-python/pull/1442).
 - Reflex: [7829](https://github.com/reflex-dev/reflex/pull/7829).
 - Roboflow trackers: [675](https://github.com/roboflow/trackers/pull/675).
@@ -60,7 +61,7 @@ Each link leads to the merged change and its review history. Built with AI codin
 
 ## Security research
 
-Filed 27 private vulnerability reports (24 via GitHub, 3 via HackerOne) covering authorization, code-execution, credential and data-exposure flaws, with 19 open-source projects; maintainers have accepted 5 so far, one published, as of December 2, 2026.
+Filed 27 private vulnerability reports (24 via GitHub, 3 via HackerOne) covering authorization, code-execution, credential and data-exposure flaws, with 19 open-source projects; maintainers have accepted 6 so far, two published (the MCP git server and FastMCP), as of December 4, 2026.
 
 Published: [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; I am a credited reporter) in the official MCP git server, where a repository's submodule configuration could run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
 

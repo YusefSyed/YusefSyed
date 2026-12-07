@@ -11,7 +11,7 @@ I red-team AI agents and audit LLM evals. Looking for a full-time role from Janu
 | Agent red teaming | Part-time contract red-teaming multi-tool LangGraph agents with Inspect AI for a YC-backed AI startup (client confidential) |
 | Security | Credited reporter on a high-severity advisory in the official MCP git server: [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (CVSS 7.8) |
 | Evals that score correctly | Merged fixes in [Google ADK](https://github.com/google/adk-python/pull/8074), [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) and [W&B RAI Toolkit](https://github.com/wandb/rai-toolkit/pull/106) |
-| Open source | **30 merged PRs in 14 repos**, including Google ADK, NVIDIA, Microsoft PyRIT, Hugging Face Transformers and Apache Arrow ([full list](RESEARCH_EVIDENCE.md#merged-upstream)) |
+| Open source | **31 merged PRs in 15 repos**, including Google ADK, NVIDIA, Microsoft PyRIT, Hugging Face Transformers and Sentry ([full list](RESEARCH_EVIDENCE.md#merged-upstream)) |
 | Prompt-injection research | [ToolEffectBench](https://github.com/YusefSyed/tool-effect-bench) ([paper](https://doi.org/10.5281/zenodo.23966727)): scores injection by what the agent changed in an offline sandbox, not what it said; 17 models, 5,628 runs |
 | Systems | [effect-tracer](https://github.com/YusefSyed/effect-tracer) (Rust, ptrace/seccomp, Ed25519): caught 19 of 20 seeded bypasses at 1.1-1.9x overhead in seccomp mode |
 
