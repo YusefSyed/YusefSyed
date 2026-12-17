@@ -1,6 +1,6 @@
 # Yusef Syed
 
-I red-team AI agents and audit LLM evals. Looking for a full-time role from January 2027, open to any US city (based in Toronto); part-time contract work now. U.S. and Canadian citizen.
+I red-team AI agents and audit LLM evals. Open to paid internships or contract roles from January 2027 in any US city (based in Toronto); part-time contract work now. U.S. and Canadian citizen.
 
 **[Résumé (PDF)](resume/Yusef_Syed_Resume.pdf)** · [Email](mailto:yusefmsyed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusef-syed-4b811a289/)
 
@@ -8,7 +8,7 @@ I red-team AI agents and audit LLM evals. Looking for a full-time role from Janu
 
 | | |
 |---|---|
-| Security | **[CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)** (high, CVSS 7.5) in pydantic-ai: its browser tools let a page reach private addresses the egress policy refuses. Credited reporter on 4 published advisories; the others are in the [official MCP git server](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, 7.8) and FastMCP ([high](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93), [medium](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2)) |
+| Security | **[CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)** (high, CVSS 7.5) in Pydantic AI Harness: its browser tools let a page reach private addresses the egress policy refuses. Credited reporter on 4 published advisories; the others are in the [official MCP git server](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, 7.8) and FastMCP ([high](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93), [medium](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2)) |
 | Agent red teaming | Part-time contract red-teaming multi-tool LangGraph agents with Inspect AI for a YC-backed AI startup (client confidential). Merged a [promptfoo fix](https://github.com/promptfoo/promptfoo/pull/12549) so concurrent red-team runs no longer read each other's config |
 | Evals that score correctly | Merged fixes in [Google ADK](https://github.com/google/adk-python/pull/8074), [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) and [W&B RAI Toolkit](https://github.com/wandb/rai-toolkit/pull/106) |
 | Open source | **33 merged PRs in 17 repos**, including Google ADK, NVIDIA, Microsoft PyRIT, promptfoo, Hugging Face Transformers and Sentry ([full list](RESEARCH_EVIDENCE.md#merged-upstream)) |

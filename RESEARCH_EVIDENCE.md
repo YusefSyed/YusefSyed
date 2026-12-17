@@ -1,6 +1,6 @@
 # Research evidence
 
-Upstream PR and advisory status checked December 10, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am looking to join a startup full-time from January 2027, open to any US city (based in Toronto).
+Upstream PR and advisory status checked December 17, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am open to paid internships or contract roles from January 2027 in any US city (based in Toronto).
 
 [Resume (PDF)](resume/Yusef_Syed_Resume.pdf) · [Email](mailto:yusefmsyed@gmail.com)
 
@@ -63,11 +63,11 @@ Each link leads to the merged change and its review history. Built with AI codin
 
 ## Security research
 
-First CVE: [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) (GHSA-7rc6-jpf2-2wcw, high, CVSS 7.5), published December 9, 2026. In pydantic-ai, `PlaywrightBrowser` and `CDPBrowser` let a page reach private addresses that the egress policy refuses (SSRF). I am a credited reporter; credit is shared.
+First CVE: [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) (GHSA-7rc6-jpf2-2wcw, high, CVSS 7.5), published December 9, 2026. In Pydantic AI Harness (pydantic-ai repo), `PlaywrightBrowser` and `CDPBrowser` let a page reach private addresses that the egress policy refuses (SSRF). I am a credited reporter; credit is shared.
 
 Published advisories (4):
 
-- [GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) / CVE-2026-148141 (high, CVSS 7.5): pydantic-ai, above.
+- [GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) / CVE-2026-148141 (high, CVSS 7.5): Pydantic AI Harness, above.
 - [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; credited reporter with a co-reporter) in the official MCP git server, where a repository's submodule configuration could run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
 - [GHSA-53cj-f5h2-r9x2](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2) (medium, CVSS 5.3; credited reporter) in FastMCP, where a percent-encoded or fragment-suffixed URI could read a resource the gateway denies.
 - [GHSA-j4mm-jcg5-fw93](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93) (high; credited reporter, shared) in FastMCP: regular-expression denial of service in URI-template resource matching, fixed in fastmcp 3.4.14.
