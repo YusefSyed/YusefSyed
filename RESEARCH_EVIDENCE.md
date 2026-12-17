@@ -39,11 +39,12 @@ A local scheduling prototype separates model suggestions from an independent con
 
 ## Merged upstream
 
-32 merged PRs in 16 external repositories, checked December 10, 2026: the 31 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
+33 merged PRs in 17 external repositories, checked December 17, 2026: the 32 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
 
 - Google ADK: [8074](https://github.com/google/adk-python/pull/8074) (an eval marked a correct no-argument tool call as a miss).
 - NVIDIA NeMo Agent Toolkit: [2630](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2630), [2641](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) (unparseable RAG-judge replies now reported as errors).
 - NVIDIA SkillSpector: [1163](https://github.com/NVIDIA/SkillSpector/pull/1163).
+- NVIDIA garak: [2441](https://github.com/NVIDIA/garak/pull/2441).
 - W&B RAI Toolkit: [30](https://github.com/wandb/rai-toolkit/pull/30), [31](https://github.com/wandb/rai-toolkit/pull/31), [51](https://github.com/wandb/rai-toolkit/pull/51), [52](https://github.com/wandb/rai-toolkit/pull/52), [106](https://github.com/wandb/rai-toolkit/pull/106) (a failed prediction's error text no longer scores as a pass), [134](https://github.com/wandb/rai-toolkit/pull/134).
 - Meridian Labs Inspect Scout: [586](https://github.com/meridianlabs-ai/inspect_scout/pull/586), [617](https://github.com/meridianlabs-ai/inspect_scout/pull/617), [681](https://github.com/meridianlabs-ai/inspect_scout/pull/681), [819](https://github.com/meridianlabs-ai/inspect_scout/pull/819).
 - Microsoft Agent Lightning: [580](https://github.com/microsoft/agent-lightning/pull/580), [582](https://github.com/microsoft/agent-lightning/pull/582), [584](https://github.com/microsoft/agent-lightning/pull/584), [585](https://github.com/microsoft/agent-lightning/pull/585).
@@ -69,8 +70,9 @@ Published advisories (3):
 - [GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) / CVE-2026-148141 (high, CVSS 7.5): pydantic-ai, above.
 - [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; credited reporter with a co-reporter) in the official MCP git server, where a repository's submodule configuration could run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
 - [GHSA-53cj-f5h2-r9x2](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2) (medium, CVSS 5.3; credited reporter) in FastMCP, where a percent-encoded or fragment-suffixed URI could read a resource the gateway denies.
+- [GHSA-j4mm-jcg5-fw93](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93) (high; credited reporter, shared) in FastMCP: regular-expression denial of service in URI-template resource matching, fixed in fastmcp 3.4.14.
 
-Other reports stay private until maintainers publish them: 48 private vulnerability reports filed with 28 open-source projects, 7 accepted by maintainers so far (3 now published), covering authorization, code-execution, credential and data-exposure flaws.
+Other reports stay private until maintainers publish them: 48 private vulnerability reports filed with 28 open-source projects, 8 accepted by maintainers so far (4 now published), covering authorization, code-execution, credential and data-exposure flaws.
 
 ## Paper findings
 
