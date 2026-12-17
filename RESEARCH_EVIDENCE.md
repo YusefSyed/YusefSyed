@@ -65,7 +65,7 @@ Each link leads to the merged change and its review history. Built with AI codin
 
 First CVE: [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) (GHSA-7rc6-jpf2-2wcw, high, CVSS 7.5), published December 9, 2026. In pydantic-ai, `PlaywrightBrowser` and `CDPBrowser` let a page reach private addresses that the egress policy refuses (SSRF). I am a credited reporter; credit is shared.
 
-Published advisories (3):
+Published advisories (4):
 
 - [GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) / CVE-2026-148141 (high, CVSS 7.5): pydantic-ai, above.
 - [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; credited reporter with a co-reporter) in the official MCP git server, where a repository's submodule configuration could run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
