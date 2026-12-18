@@ -1,13 +1,13 @@
 # Yusef Syed: AI red teaming, AI agent security and LLM evals
 
-Part-time AI red-team engineer at Silmaril (YC): I test AI agents for prompt injection, data exfiltration and MCP security flaws, and fix LLM evals that score wrong. Open to paid internships or contract roles from January 2027 in any US city. U.S. and Canadian citizen, based in Toronto.
+Part-time AI red-team engineer at Silmaril (YC): I test AI agents for prompt injection, data exfiltration and MCP security flaws, and fix LLM evals that score wrong. Open to paid internships or contract roles from January 2027 in any US city, especially San Francisco and New York. U.S. and Canadian citizen, based in Toronto.
 
 **[Résumé (PDF)](resume/Yusef_Syed_Resume.pdf)** · [Email](mailto:yusefmsyed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusef-syed-4b811a289/)
 
 ## AI agent red teaming: Silmaril (YC)
 
-- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI procurement platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats): indirect prompt injection, data exfiltration, persistence and audit-trail accuracy. Client and findings stay confidential.
-- Earlier, red-teamed a mock-backend agent in [Inspect AI](https://inspect.aisi.org.uk/) (1,400+ runs): it hard-coded a vendor API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29. [Method](RESEARCH_EVIDENCE.md#ai-red-team-engagement-silmaril-yc)
+- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI workflow platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats): indirect prompt injection, data exfiltration, persistence and audit-trail accuracy. Client and findings stay confidential.
+- Earlier, red-teamed a mock-backend agent in [Inspect AI](https://inspect.aisi.org.uk/) (1,400+ runs): it hard-coded an API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29. [Method](RESEARCH_EVIDENCE.md#ai-red-team-engagement-silmaril-yc)
 
 ## LLM security advisories and MCP security
 

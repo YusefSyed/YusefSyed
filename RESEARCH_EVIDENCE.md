@@ -2,7 +2,7 @@
 
 Security advisories, an AI red-team engagement, prompt-injection benchmark results, and every merged upstream PR, with links. Upstream PR and advisory status checked December 17, 2026.
 
-Based in Toronto; open to paid internships or contract roles from January 2027 in any US city, with part-time contract work now. University of Toronto, B.Sc. Math & Physical Sciences (first year), intended Math & Computer Science double major, expected May 2030.
+Based in Toronto; open to paid internships or contract roles from January 2027 in any US city, especially San Francisco and New York, with part-time contract work now. University of Toronto, B.Sc. Math & Physical Sciences (first year), intended Math & Computer Science double major, expected May 2030.
 
 Tools: Python, Rust, TypeScript, Inspect AI, PyRIT, MCP, LangGraph, Docker, Linux (ptrace, seccomp).
 
@@ -23,9 +23,9 @@ Other reports stay private until maintainers publish them: 48 private vulnerabil
 
 **Silmaril (YC)**, AI Red-Team Engineer, part-time, Nov 2026 to present. The client and the findings stay confidential; this section describes the method only.
 
-- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI procurement platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats, connector approval gates and audit-trail accuracy.
+- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI workflow platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats, connector approval gates and audit-trail accuracy.
 - Built a Python canary server to compare what the agent actually did with what it told the user, and scored runs against controls.
-- Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded a vendor API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
+- Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded an API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
 
 ## ToolEffectBench: prompt-injection evaluation
 
