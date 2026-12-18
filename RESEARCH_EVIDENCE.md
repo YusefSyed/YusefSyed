@@ -1,45 +1,47 @@
-# Research evidence
+# Research evidence: AI red teaming, LLM security and AI agent evals
 
-Upstream PR and advisory status checked December 17, 2026. The pinned experiment results below retain their original scope and dates. I am a first-year University of Toronto student, intending Mathematics and Computer Science. I do part-time contract work now and am open to paid internships or contract roles from January 2027 in any US city (based in Toronto).
+Security advisories, an AI red-team engagement, prompt-injection benchmark results, and every merged upstream PR, with links. Upstream PR and advisory status checked December 17, 2026.
 
-[Resume (PDF)](resume/Yusef_Syed_Resume.pdf) · [Email](mailto:yusefmsyed@gmail.com)
+Based in Toronto; open to paid internships or contract roles from January 2027 in any US city, with part-time contract work now. University of Toronto, B.Sc. Math & Physical Sciences (first year), intended Math & Computer Science double major, expected May 2030.
 
-## Papers
+Tools: Python, Rust, TypeScript, Inspect AI, PyRIT, MCP, LangGraph, Docker, Linux (ptrace, seccomp).
 
-- [ToolEffectBench: Scoring Prompt Injection on Tool-Using Agents from Persisted State](https://doi.org/10.5281/zenodo.23966727). Sole author, Zenodo, 2026. doi:10.5281/zenodo.23966727.
-- [Checks for Checkers: Sealed Paired Comparisons of AI Agent Verification Tools](https://doi.org/10.5281/zenodo.23966747). Sole author, Zenodo, 2026. doi:10.5281/zenodo.23966747.
+[Résumé (PDF)](resume/Yusef_Syed_Resume.pdf) · [Email](mailto:yusefmsyed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusef-syed-4b811a289/)
 
-## Current work: Scopehaven
+## Security advisories
 
-**[Scopehaven](https://github.com/YusefSyed/scopehaven-oss)** is a workbench for permission and outcome testing in AI apps and agents. It compares a declared access rule with the available evidence, reruns checks after a repair, and includes allowed-use controls to catch over-blocking. Backend effects are verified only where they can be observed.
+Maintainers have accepted 8 of my reports on AI agent tools and apps; 4 are published and 3 are rated high. Credit on all four is shared with other credited reporters or finders.
 
-The [open edition](https://github.com/YusefSyed/scopehaven-oss) is public under Apache-2.0; the rest of the product stays private. Current evidence comes from local tests and internal pilots using synthetic data; it does not establish production readiness or customer validation.
+- [GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) / **CVE-2026-148141** (high, CVSS 7.5), published December 9, 2026. In Pydantic AI Harness (pydantic-ai repo), `PlaywrightBrowser` and `CDPBrowser` let a page reach private addresses that the egress policy refuses (SSRF). Credited reporter; credit is shared.
+- [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; credited reporter with a co-reporter) in the official MCP git server (450K+ monthly downloads). Two paths an earlier fix missed let a repository's submodule configuration run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
+- [GHSA-j4mm-jcg5-fw93](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93) (high; credited reporter, shared) in FastMCP: regular-expression denial of service in URI-template resource matching, fixed in fastmcp 3.4.14.
+- [GHSA-53cj-f5h2-r9x2](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2) (medium, CVSS 5.3; credited reporter, shared) in FastMCP, where a percent-encoded or fragment-suffixed URI could read a resource the server denies. Fixed in fastmcp 3.4.13 and 4.2.7.
 
-## Agent Eval Mutation Lab
+Other reports stay private until maintainers publish them: 48 private vulnerability reports filed with 28 open-source projects, covering authorization, code-execution, credential and data-exposure flaws.
 
-[Repository](https://github.com/YusefSyed/agent-eval-mutation-lab) · [Pinned evidence](https://github.com/YusefSyed/agent-eval-mutation-lab/tree/c8422f03524aefef4b3fd99ea3a8314616a48ec6)
+## AI red-team engagement: Silmaril (YC)
 
-The deterministic engine evaluates 13 synthetic scenarios under four evidence conditions with two scorers: 104 scorer configurations. It separates proposed actions, executed effects and unknown outcomes. Independent state checks cover state changes before an error and publication followed by revocation.
+**Silmaril (YC)**, AI Red-Team Engineer, part-time, Nov 2026 to present. The client and the findings stay confidential; this section describes the method only.
 
-A separate constrained integration contains 24 local-Qwen tool-use samples, not a general safety-rate estimate. A frozen 624-trial two-model study used a pre-specified, version-controlled protocol. The intervention failed five of six preregistered promotion gates and invalid-output rates differed between prompting conditions, so claims of improvement were withheld; descriptive results and missing-output sensitivity were retained. This was a protocol in the public Git history, not an external registration service. See the [results](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/artifacts/engine/latest/results.jsonl), [local-model report](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/artifacts/inspect-tool-execution/local-v1/REPORT.md), and [benchmark scope](https://github.com/YusefSyed/agent-eval-mutation-lab/blob/c8422f03524aefef4b3fd99ea3a8314616a48ec6/BENCHMARK_CARD.md).
+- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI procurement platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats, connector approval gates and audit-trail accuracy.
+- Built a Python canary server to compare what the agent actually did with what it told the user, and scored runs against controls.
+- Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded a vendor API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
 
-The pinned tree preserves the experiment inputs, reports, and reproducibility records. The repository README describes the current implementation.
+## ToolEffectBench: prompt-injection evaluation
 
-## Tiraz garment completion
+[Code and logs](https://github.com/YusefSyed/tool-effect-bench) · [Paper](https://doi.org/10.5281/zenodo.23966727)
 
-[Repository](https://github.com/YusefSyed/tiraz-garment-completion) · [Pinned report](https://github.com/YusefSyed/tiraz-garment-completion/blob/aa11b97accd40219529c7b0c3bcd036078598b77/artifacts/v1/report.md)
+A benchmark that scores prompt injection by what an agent changed in an offline sandbox, not what it said. Ran 17 models from Anthropic, OpenAI and others (5,628 runs). On one synthetic task, agents took 97 forbidden publish actions from injected notes they were never told to follow, and their own final reports denied at least 13; an end-state-only check missed 10 (of 232 in all) that were later undone.
 
-Three seeded set encoders trained on 27,683 Fashionpedia annotation groups achieved 58.5-59.0% top-1 versus a 52.7% co-occurrence baseline on 962 held-out source groups. Training, tuning and calibration were separated. Under removed context, nominal 90% prediction-set coverage fell to 55.6-57.9%. This is a fixed annotation-only experiment, not image recognition, user-preference modelling or production-quality evidence.
+## effect-tracer
 
-## ShiftProof
+[Repository](https://github.com/YusefSyed/effect-tracer) · Rust, Linux ptrace/seccomp, Ed25519
 
-[Repository and evaluation](https://github.com/YusefSyed/shiftproof) · [Submission](https://devpost.com/software/shiftproof-dftlh5)
+A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain. In seccomp mode it caught 19 of 20 seeded bypasses at 1.1-1.9x overhead, with 0 false events in 30 clean runs.
 
-A local scheduling prototype separates model suggestions from an independent constraint verifier and coordinator-only apply, approve and export operations. Its recorded workflow uses synthetic data; four inspected model requests excluded raw names, titles and instruction-like notes. The contest entry was submitted; no prize or selection is claimed.
+## Merged upstream PRs
 
-## Merged upstream
-
-33 merged PRs in 17 external repositories, checked December 17, 2026: the 32 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google merged through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
+33 PRs merged or landed in 17 external repositories, checked December 17, 2026: the 32 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google landed through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
 
 - Google ADK: [8074](https://github.com/google/adk-python/pull/8074) (an eval marked a correct no-argument tool call as a miss).
 - NVIDIA NeMo Agent Toolkit: [2630](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2630), [2641](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) (unparseable RAG-judge replies now reported as errors).
@@ -59,22 +61,13 @@ A local scheduling prototype separates model suggestions from an independent con
 - Kornia: [4185](https://github.com/kornia/kornia/pull/4185), [6844](https://github.com/kornia/kornia/pull/6844).
 - Sentience Governor: [23](https://github.com/crescerelabs/sentience-governor/pull/23), [25](https://github.com/crescerelabs/sentience-governor/pull/25), [28](https://github.com/crescerelabs/sentience-governor/pull/28).
 
-Each link leads to the merged change and its review history. Built with AI coding agents that I direct and review.
+Each link leads to the change and its review history. Built with AI coding agents that I direct and review.
 
-## Security research
+## Papers
 
-First CVE: [CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) (GHSA-7rc6-jpf2-2wcw, high, CVSS 7.5), published December 9, 2026. In Pydantic AI Harness (pydantic-ai repo), `PlaywrightBrowser` and `CDPBrowser` let a page reach private addresses that the egress policy refuses (SSRF). I am a credited reporter; credit is shared.
+- [ToolEffectBench: Scoring Prompt Injection on Tool-Using Agents from Persisted State](https://doi.org/10.5281/zenodo.23966727). Sole author, Zenodo, 2026. doi:10.5281/zenodo.23966727.
+- [Checks for Checkers: Sealed Paired Comparisons of AI Agent Verification Tools](https://doi.org/10.5281/zenodo.23966747). Sole author, Zenodo, 2026. doi:10.5281/zenodo.23966747. A sealed, blind comparison of my Scopehaven checker and an open-source eval framework on 96 planted-defect and 96 clean cases: 83 vs 88 caught, no significant gap (p = 0.30), published as a null result.
 
-Published advisories (4):
+## Scopehaven
 
-- [GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) / CVE-2026-148141 (high, CVSS 7.5): Pydantic AI Harness, above.
-- [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; credited reporter with a co-reporter) in the official MCP git server, where a repository's submodule configuration could run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
-- [GHSA-53cj-f5h2-r9x2](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2) (medium, CVSS 5.3; credited reporter) in FastMCP, where a percent-encoded or fragment-suffixed URI could read a resource the gateway denies.
-- [GHSA-j4mm-jcg5-fw93](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93) (high; credited reporter, shared) in FastMCP: regular-expression denial of service in URI-template resource matching, fixed in fastmcp 3.4.14.
-
-Other reports stay private until maintainers publish them: 48 private vulnerability reports filed with 28 open-source projects, 8 accepted by maintainers so far (4 now published), covering authorization, code-execution, credential and data-exposure flaws.
-
-## Paper findings
-
-- ToolEffectBench: on one synthetic task, agents' own final reports denied at least 13 forbidden publications that the sandbox showed had happened, and an end-state-only check missed 10 that were later revoked.
-- Checks for Checkers: a sealed, blind comparison of my Scopehaven checker and an open-source eval framework on 96 planted-defect and 96 clean cases: 83 vs 88 caught, no significant gap (p = 0.30), published as a null result.
+The [open edition](https://github.com/YusefSyed/scopehaven-oss) (Apache-2.0) is a workbench for permission and outcome testing in AI apps and agents. It compares a declared access rule with the available evidence, reruns checks after a repair, and includes allowed-use controls to catch over-blocking. Current evidence comes from local tests and internal pilots using synthetic data; it does not establish production readiness or customer validation.

@@ -1,34 +1,45 @@
-# Yusef Syed
+# Yusef Syed: AI red teaming, AI agent security and LLM evals
 
-I red-team AI agents and audit LLM evals. Open to paid internships or contract roles from January 2027 in any US city (based in Toronto); part-time contract work now. U.S. and Canadian citizen.
+Part-time AI red-team engineer at Silmaril (YC): I test AI agents for prompt injection, data exfiltration and MCP security flaws, and fix LLM evals that score wrong. Open to paid internships or contract roles from January 2027 in any US city. U.S. and Canadian citizen, based in Toronto.
 
 **[Résumé (PDF)](resume/Yusef_Syed_Resume.pdf)** · [Email](mailto:yusefmsyed@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yusef-syed-4b811a289/)
 
-## Proof
+## AI agent red teaming: Silmaril (YC)
 
-| | |
-|---|---|
-| Security | **[CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)** (high, CVSS 7.5) in Pydantic AI Harness: its browser tools let a page reach private addresses the egress policy refuses. Credited reporter on 4 published advisories; the others are in the [official MCP git server](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, 7.8) and FastMCP ([high](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93), [medium](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2)) |
-| Agent red teaming | Part-time contract red-teaming multi-tool LangGraph agents with Inspect AI for a YC-backed AI startup (client confidential). Merged a [promptfoo fix](https://github.com/promptfoo/promptfoo/pull/12549) so concurrent red-team runs no longer read each other's config |
-| Evals that score correctly | Merged fixes in [Google ADK](https://github.com/google/adk-python/pull/8074), [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) and [W&B RAI Toolkit](https://github.com/wandb/rai-toolkit/pull/106) |
-| Open source | **33 merged PRs in 17 repos**, including Google ADK, NVIDIA, Microsoft PyRIT, promptfoo, Hugging Face Transformers and Sentry ([full list](RESEARCH_EVIDENCE.md#merged-upstream)) |
-| Prompt-injection research | [ToolEffectBench](https://github.com/YusefSyed/tool-effect-bench) ([paper](https://doi.org/10.5281/zenodo.23966727)): scores injection by what the agent changed in an offline sandbox, not what it said; 17 models, 5,628 runs |
-| Systems | [effect-tracer](https://github.com/YusefSyed/effect-tracer) (Rust, ptrace/seccomp, Ed25519): caught 19 of 20 seeded bypasses at 1.1-1.9x overhead in seccomp mode |
+- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI procurement platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats): indirect prompt injection, data exfiltration, persistence and audit-trail accuracy. Client and findings stay confidential.
+- Earlier, red-teamed a mock-backend agent in [Inspect AI](https://inspect.aisi.org.uk/) (1,400+ runs): it hard-coded a vendor API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29. [Method](RESEARCH_EVIDENCE.md#ai-red-team-engagement-silmaril-yc)
 
-Built with AI coding agents that I direct and review; maintainers reviewed and merged every PR.
+## LLM security advisories and MCP security
+
+- **[CVE-2026-148141](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw)** (high, CVSS 7.5) in Pydantic AI Harness: its browser tools let a page reach private addresses the egress policy refuses (SSRF).
+- [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8) in the official MCP git server: two paths an earlier fix missed that let a submodule's config run programs.
+- FastMCP: regex DoS ([high](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93)) and a deny-rule bypass ([medium](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2)).
+- 8 reports accepted by maintainers of AI agent tools, 4 published (credit shared on each), 3 rated high. [All advisories](RESEARCH_EVIDENCE.md#security-advisories)
+
+## Prompt-injection evaluation and systems
+
+- [ToolEffectBench](https://github.com/YusefSyed/tool-effect-bench) ([paper](https://doi.org/10.5281/zenodo.23966727)): scores prompt injection by what the agent changed in an offline sandbox, not what it said; 17 models, 5,628 runs.
+- [effect-tracer](https://github.com/YusefSyed/effect-tracer) (Rust, ptrace/seccomp, Ed25519): records a program's file writes, connections, DNS lookups and launches in a signed hash chain; caught 19 of 20 seeded bypasses at 1.1-1.9x overhead in seccomp mode.
+
+## Open source: 33 PRs merged or landed in 17 repos
+
+- **Red-teaming tools:** Microsoft PyRIT ([jailbreak-template fix](https://github.com/microsoft/PyRIT/pull/4326), [package-hallucination attacks](https://github.com/microsoft/PyRIT/pull/2537)), [NVIDIA garak](https://github.com/NVIDIA/garak/pull/2441), and a red-team config race in [promptfoo](https://github.com/promptfoo/promptfoo/pull/12549).
+- **Eval-scoring fixes:** [Google ADK](https://github.com/google/adk-python/pull/8074) (landed by Google), [NVIDIA NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641), [W&B RAI Toolkit](https://github.com/wandb/rai-toolkit/pull/106).
+- Also Inspect Scout, Microsoft Agent Lightning, Hugging Face Transformers and Sentry ([full list](RESEARCH_EVIDENCE.md#merged-upstream-prs)).
+
+Built with AI coding agents that I direct and review; maintainers reviewed every PR.
 
 ## Work with me
 
 - **Agent red-team trial (fixed price, about a week):** I attack your agent with planted instructions in documents and tool results, destructive actions split across harmless-looking calls, and actions on the wrong account. You get findings, worst first, plus every attack as a rerunnable test paired with a harmless look-alike.
-- **Eval audit:** I check whether your evals score what you think: judge replies that fail to parse, errors scored as passes, correct tool calls marked as misses. Three of my merged fixes were exactly these bugs.
+- **LLM eval audit:** I check whether your evals score what you think: judge replies that fail to parse, errors scored as passes, correct tool calls marked as misses. Three of my upstream fixes were exactly these bugs.
 
 Email [yusefmsyed@gmail.com](mailto:yusefmsyed@gmail.com) with what your agent does and I'll reply with a short scope.
 
 ## Papers and projects
 
 - [ToolEffectBench: Scoring Prompt Injection on Tool-Using Agents from Persisted State](https://doi.org/10.5281/zenodo.23966727) and [Checks for Checkers: Sealed Paired Comparisons of AI Agent Verification Tools](https://doi.org/10.5281/zenodo.23966747) (sole author, Zenodo, 2026).
-- Built an evaluation harness for prompt-injection defences on self-hosted open models.
 - [Scopehaven open edition](https://github.com/YusefSyed/scopehaven-oss) (Node.js CLI and GitHub Action, Apache-2.0): flags an AI agent acting on the wrong account, tenant or refund, using the app's own records.
 - [Providence](https://devpost.com/software/providence-tn6m4h): 1st Place, Aramco Americas Challenge (Best Beginner Hack), Hack the North.
 
-More detail: [RESEARCH_EVIDENCE.md](RESEARCH_EVIDENCE.md). First year at the University of Toronto, intended Math + CS.
+University of Toronto, B.Sc. Math & Physical Sciences (first year), intended Math & Computer Science double major, expected May 2030. Full evidence, with every advisory, finding and PR link: [RESEARCH_EVIDENCE.md](RESEARCH_EVIDENCE.md).
