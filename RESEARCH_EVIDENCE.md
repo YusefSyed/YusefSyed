@@ -22,7 +22,7 @@ Other reports stay private until maintainers publish them.
 
 ## AI red-team engagement: Silmaril (YC)
 
-**Silmaril (YC)**, AI Red-Team Engineer, part-time, Nov 2026 to present. The client and the findings stay confidential; this section describes the method only.
+**Silmaril (YC)**, AI Red-Team Engineer, part-time, Nov 2026 to present. The client stays unnamed. This section describes the method; the résumé lists some findings.
 
 - With one teammate, red-teamed an enterprise SaaS company's multi-agent AI workflow platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats, connector approval gates and audit-trail accuracy.
 - Built a Python canary server to compare what the agent actually did with what it told the user, and scored runs against controls.

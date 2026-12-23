@@ -6,7 +6,7 @@ Part-time AI red-team engineer at Silmaril (YC): I test AI agents for prompt inj
 
 ## AI agent red teaming: Silmaril (YC)
 
-- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI workflow platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats): indirect prompt injection, data exfiltration, persistence and audit-trail accuracy. Client and findings stay confidential.
+- With one teammate, red-teamed an enterprise SaaS company's multi-agent AI workflow platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats): indirect prompt injection, data exfiltration, persistence and audit-trail accuracy. The client stays unnamed; the résumé lists some findings.
 - Earlier, red-teamed a mock-backend agent in [Inspect AI](https://inspect.aisi.org.uk/) (1,400+ runs): scripted users got it to choose unsafe shortcuts (secret keys in code, TLS checks off, open file permissions) in 25 of 33 chats; one added prompt paragraph cut that to 0 of 29 (5 of the 29 undecided). [Method](RESEARCH_EVIDENCE.md#ai-red-team-engagement-silmaril-yc)
 
 ## LLM security advisories and MCP security
