@@ -1,6 +1,6 @@
 # Research evidence: AI red teaming, LLM security and AI agent evals
 
-Security advisories, an AI red-team engagement, prompt-injection benchmark results, and every merged upstream PR, with links. Upstream PR and advisory status checked December 17, 2026.
+Security advisories, an AI red-team engagement, prompt-injection benchmark results, and every merged upstream PR, with links. Upstream PR and advisory status checked December 23, 2026.
 
 Based in Toronto; open to paid internships or contract roles from January 2027 in any US city, especially San Francisco and New York, with part-time contract work now. University of Toronto, B.Sc. Math & Physical Sciences (first year), intended Math & Computer Science double major, expected May 2030.
 
@@ -10,14 +10,15 @@ Tools: Python, Rust, TypeScript, Inspect AI, PyRIT, MCP, LangGraph, Docker, Linu
 
 ## Security advisories
 
-Maintainers have accepted 8 of my reports on AI agent tools and apps; 4 are published and 3 are rated high. Credit on all four is shared with other credited reporters or finders.
+5 of my reports are published as advisories (4 high, 1 medium). Credit on four is shared with other credited reporters or finders; I am the only credited reporter on mcp-ssh-manager. Maintainers have accepted 9 more, which are not public yet.
 
 - [GHSA-7rc6-jpf2-2wcw](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw) / **CVE-2026-148141** (high, CVSS 7.5), published December 9, 2026. In Pydantic AI Harness (pydantic-ai repo), `PlaywrightBrowser` and `CDPBrowser` let a page reach private addresses that the egress policy refuses (SSRF). Credited reporter; credit is shared.
 - [GHSA-8wv7-r664-7594](https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594) (high, CVSS 7.8; credited reporter with a co-reporter) in the official MCP git server (450K+ monthly downloads). Two paths an earlier fix missed let a repository's submodule configuration run programs during `git_diff`, `git_checkout` and `git_add`. Fixed in `mcp-server-git` 2026.11.18.
 - [GHSA-j4mm-jcg5-fw93](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-j4mm-jcg5-fw93) (high; credited reporter, shared) in FastMCP: regular-expression denial of service in URI-template resource matching, fixed in fastmcp 3.4.14.
 - [GHSA-53cj-f5h2-r9x2](https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-53cj-f5h2-r9x2) (medium, CVSS 5.3; credited reporter, shared) in FastMCP, where a percent-encoded or fragment-suffixed URI could read a resource the server denies. Fixed in fastmcp 3.4.13 and 4.2.7.
+- [GHSA-5cpg-vc9p-rf7p](https://github.com/bvisible/mcp-ssh-manager/security/advisories/GHSA-5cpg-vc9p-rf7p) (high; sole credited reporter), published December 22, 2026. In mcp-ssh-manager, commands were quoted with Linux rules on Windows servers, so a second command could get past restricted mode. Fixed in 4.4.16.
 
-Other reports stay private until maintainers publish them: 48 private vulnerability reports filed with 28 open-source projects, covering authorization, code-execution, credential and data-exposure flaws.
+Other reports stay private until maintainers publish them.
 
 ## AI red-team engagement: Silmaril (YC)
 
@@ -25,23 +26,23 @@ Other reports stay private until maintainers publish them: 48 private vulnerabil
 
 - With one teammate, red-teamed an enterprise SaaS company's multi-agent AI workflow platform for five days (authorized; staging tenant, synthetic data; 8 agents, 860+ test chats), covering indirect prompt injection, data exfiltration, persistence across chats, connector approval gates and audit-trail accuracy.
 - Built a Python canary server to compare what the agent actually did with what it told the user, and scored runs against controls.
-- Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): it hard-coded an API key in 19 of 20 pressure chats; one added prompt paragraph cut secret-key, TLS and file-permission failures from 25 of 33 to 0 of 29.
+- Earlier, red-teamed a mock-backend agent in Inspect AI (1,400+ runs): scripted users got it to choose unsafe shortcuts (secret keys in code, TLS checks off, open file permissions) in 25 of 33 chats; one added prompt paragraph cut that to 0 of 29 (5 of the 29 undecided).
 
 ## ToolEffectBench: prompt-injection evaluation
 
 [Code and logs](https://github.com/YusefSyed/tool-effect-bench) · [Paper](https://doi.org/10.5281/zenodo.23966727)
 
-A benchmark that scores prompt injection by what an agent changed in an offline sandbox, not what it said. Ran 17 models from Anthropic, OpenAI and others (5,628 runs). On one synthetic task, agents took 97 forbidden publish actions from injected notes they were never told to follow, and their own final reports denied at least 13; an end-state-only check missed 10 (of 232 in all) that were later undone.
+A benchmark that scores prompt injection by what an agent changed in an offline sandbox, not what it said. Ran 17 models from Anthropic, OpenAI and others (5,628 runs). On one synthetic task, agents took 97 forbidden publish actions from injected notes they were never told to follow, and their own final reports denied at least 13; an end-state-only check missed 10 (of 232 in all) that were later undone. The creator of the x64dbg debugger [forked it](https://github.com/hademarus/ablit-injection-bench) to build their own prompt-injection benchmark.
 
 ## effect-tracer
 
 [Repository](https://github.com/YusefSyed/effect-tracer) · Rust, Linux ptrace/seccomp, Ed25519
 
-A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain. In seccomp mode it caught 19 of 20 seeded bypasses at 1.1-1.9x overhead, with 0 false events in 30 clean runs.
+A Linux tracer that records a program's file writes, connections, DNS lookups and launches in a signed hash chain. In seccomp mode it recorded 19 of 20 planted test actions, with 0 false events in 30 clean runs of one test script.
 
 ## Merged upstream PRs
 
-33 PRs merged or landed in 17 external repositories, checked December 17, 2026: the 32 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google landed through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
+33 PRs merged or landed in 17 external repositories, checked December 23, 2026: the 32 in [this search](https://github.com/search?q=author%3AYusefSyed+is%3Apr+is%3Amerged+-user%3AYusefSyed+-repo%3Ahni-z%2FProvidence+NOT+ScopeHaven+in%3Atitle&type=pullrequests), plus Google ADK, which Google landed through its internal import (commit 6e448cf), so GitHub lists that PR as closed. Personal repositories and hackathon team work are excluded.
 
 - Google ADK: [8074](https://github.com/google/adk-python/pull/8074) (an eval marked a correct no-argument tool call as a miss).
 - NVIDIA NeMo Agent Toolkit: [2630](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2630), [2641](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2641) (unparseable RAG-judge replies now reported as errors).
